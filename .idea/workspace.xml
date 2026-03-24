@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="2-20-cpy-redis-cache">
+      <change beforePath="$PROJECT_DIR$/docs/dev-ops/nginx/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/dev-ops/nginx/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_list_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_list_mapper.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\01_application\015_maven\apache-maven-3.9.4" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\01_application\015_maven\apache-maven-3.9.4\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="32Q4FbzwyNFW9N4s3NZQBJaxV02" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Docker.dev-ops/docker-compose-environment-aliyun.yml.redis-admin: Compose Deployment.executor": "Run",
+    "Docker.dev-ops/docker-compose-environment-aliyun.yml.redis: Compose Deployment.executor": "Run",
+    "JUnit.ApiTest.test_rabbitmq.executor": "Run",
+    "JUnit.GroupBuyActivityDaoTest.executor": "Debug",
+    "JUnit.GroupBuyActivityDaoTest.test_queryGroupBuyActivityList.executor": "Debug",
+    "JUnit.GroupBuyActivityDaoTest.test_selectGroupBuyActivityById.executor": "Debug",
+    "JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList.executor": "Run",
+    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial.executor": "Debug",
+    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_error.executor": "Debug",
+    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_no_tag.executor": "Debug",
+    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_with_valid_tag.executor": "Debug",
+    "JUnit.ITagServiceTest.test_get_tag_bitmap.executor": "Run",
+    "JUnit.ITagServiceTest.test_queryCrowdTagsJobEntity.executor": "Debug",
+    "JUnit.ITradeLockOrderServiceTest.test_lockMarketPayOrder.executor": "Run",
+    "JUnit.Link01Test.test_model01_01.executor": "Run",
+    "JUnit.Link02Test.test_model02_01.executor": "Run",
+    "JUnit.Link02Test.test_model02_02.executor": "Run",
+    "JUnit.MarketIndexControllerTest.test_queryGroupBuyMarketConfig.executor": "Debug",
+    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder.executor": "Run",
+    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_list.executor": "Debug",
+    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_mq.executor": "Run",
+    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_teamId_not_null.executor": "Run",
+    "JUnit.TagCrowdRangeTest.executor": "Debug",
+    "JUnit.TagCrowdRangeTest.testTagCrowdIndex.executor": "Debug",
+    "JUnit.TradeSettlementOrderServiceTest.test_settlementMarketPayOrder.executor": "Run",
+    "Maven.group-buy-market [clean].executor": "Run",
+    "Maven.group-buy-market [validate].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.Application.executor": "Debug",
+    "git-widget-placeholder": "3-2-260320-cpy-ui-2-interface",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/08_github/group-buy-market/docs",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="cn.bugstack.domain.trade.model.entity" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\08_github\group-buy-market\docs" />
+      <recent name="D:\08_github\group-buy-market\docs\ui2\html\images" />
+      <recent name="D:\08_github\group-buy-market\group-buy-market-types\src\main\java\cn\bugstack\types" />
+      <recent name="D:\08_github\group-buy-market\group-buy-market-app\src\test\java\cn\bugstack\test\infrastructure\dao" />
+      <recent name="D:\08_github\group-buy-market\group-buy-market-app\src\main\resources\mybatis\mapper" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\08_github\group-buy-market\docs\ui2\html" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="cn.bugstack.config" />
+      <recent name="cn.bugstack.test.domain.trade" />
+      <recent name="cn.bugstack.domain.trade.model.entity" />
+      <recent name="cn.bugstack.infrastructure.dao.po" />
+      <recent name="cn.bugstack.infrastructure.redis" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Application">
+    <configuration name="ApiTest.test_rabbitmq" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.ApiTest" />
+      <option name="METHOD_NAME" value="test_rabbitmq" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ITagServiceTest.test_queryCrowdTagsJobEntity" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.domain.tag.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.domain.tag" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.domain.tag.ITagServiceTest" />
+      <option name="METHOD_NAME" value="test_queryCrowdTagsJobEntity" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MarketTradeControllerTest.test_lockMarketPayOrder_mq" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.trigger.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.trigger" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.trigger.MarketTradeControllerTest" />
+      <option name="METHOD_NAME" value="test_lockMarketPayOrder_mq" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TagCrowdRangeTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.domain.tag.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.domain.tag" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.domain.tag.TagCrowdRangeTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TagCrowdRangeTest.testTagCrowdIndex" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bugstack.test.domain.tag.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bugstack.test.domain.tag" />
+      <option name="MAIN_CLASS_NAME" value="cn.bugstack.test.domain.tag.TagCrowdRangeTest" />
+      <option name="METHOD_NAME" value="testTagCrowdIndex" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="group-buy-market-app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.bugstack.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.TagCrowdRangeTest.testTagCrowdIndex" />
+        <item itemvalue="JUnit.TagCrowdRangeTest" />
+        <item itemvalue="JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_mq" />
+        <item itemvalue="JUnit.ITagServiceTest.test_queryCrowdTagsJobEntity" />
+        <item itemvalue="JUnit.ApiTest.test_rabbitmq" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="" />
+      <created>1757339360328</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757339360328</updated>
+      <workItem from="1757339361554" duration="3832000" />
+      <workItem from="1757395247595" duration="20669000" />
+      <workItem from="1757422280935" duration="99140000" />
+      <workItem from="1757927081530" duration="7319000" />
+      <workItem from="1757934460579" duration="128754000" />
+      <workItem from="1758614410071" duration="38556000" />
+      <workItem from="1759982072305" duration="3950000" />
+      <workItem from="1760011585797" duration="4060000" />
+      <workItem from="1760083495946" duration="6000" />
+      <workItem from="1760087678549" duration="96000" />
+      <workItem from="1760087782020" duration="8102000" />
+      <workItem from="1760360242788" duration="173000" />
+      <workItem from="1761197138098" duration="7543000" />
+      <workItem from="1761883698794" duration="1018000" />
+      <workItem from="1765421842821" duration="2738000" />
+      <workItem from="1765454099703" duration="192000" />
+      <workItem from="1765454679172" duration="536000" />
+      <workItem from="1765608958033" duration="43671000" />
+      <workItem from="1773989242650" duration="31648000" />
+    </task>
+    <task id="LOCAL-00001" summary="初始项目工程">
+      <option name="closed" value="true" />
+      <created>1757409320241</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1757409320241</updated>
+    </task>
+    <task id="LOCAL-00002" summary="2-2">
+      <option name="closed" value="true" />
+      <created>1757425801187</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1757425801187</updated>
+    </task>
+    <task id="LOCAL-00003" summary="2-3-20250911-cpy-multi-thread">
+      <option name="closed" value="true" />
+      <created>1757595097239</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1757595097239</updated>
+    </task>
+    <task id="LOCAL-00004" summary="2-4-20250912-cpy-discount-calculate">
+      <option name="closed" value="true" />
+      <created>1757660020262</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1757660020262</updated>
+    </task>
+    <task id="LOCAL-00005" summary="2-5-20250912-cpy-crowd-tags">
+      <option name="closed" value="true" />
+      <created>1757678942749</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1757678942749</updated>
+    </task>
+    <task id="LOCAL-00006" summary="2-6-20250913-cpy-spilt-table">
+      <option name="closed" value="true" />
+      <created>1757745472554</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1757745472554</updated>
+    </task>
+    <task id="LOCAL-00007" summary="2-7-20250913-cpy-tagNode">
+      <option name="closed" value="true" />
+      <created>1757755793066</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1757755793066</updated>
+    </task>
+    <task id="LOCAL-00008" summary="2-8-250915-cpy-dcc">
+      <option name="closed" value="true" />
+      <created>1757924549182</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1757924549182</updated>
+    </task>
+    <task id="LOCAL-00009" summary="2-9-250916-cpy-trade">
+      <option name="closed" value="true" />
+      <created>1758010757858</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1758010757858</updated>
+    </task>
+    <task id="LOCAL-00010" summary="2-10-250916-cpy-link-design">
+      <option name="closed" value="true" />
+      <created>1758018618454</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1758018618454</updated>
+    </task>
+    <task id="LOCAL-00011" summary="2-11-250916-cpy-trade-rule-link">
+      <option name="closed" value="true" />
+      <created>1758104566488</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1758104566488</updated>
+    </task>
+    <task id="LOCAL-00012" summary="2-12-250917-cpy-trade-settlement">
+      <option name="closed" value="true" />
+      <created>1758184213835</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1758184213835</updated>
+    </task>
+    <task id="LOCAL-00013" summary="2-12-250918-cpy-settlement-rule">
+      <option name="closed" value="true" />
+      <created>1758268195034</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1758268195034</updated>
+    </task>
+    <task id="LOCAL-00014" summary="2-14-250919-cpy-notify-job">
+      <option name="closed" value="true" />
+      <created>1758545852741</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1758545852741</updated>
+    </task>
+    <task id="LOCAL-00015" summary="2-20-cpy-redis-cache">
+      <option name="closed" value="true" />
+      <created>1760096620381</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1760096620381</updated>
+    </task>
+    <task id="LOCAL-00016" summary="2-20-cpy-redis-cache">
+      <option name="closed" value="true" />
+      <created>1760106437648</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1760106437648</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="3-2-260320-cpy-ui-2-interface" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: init project by xfg" />
+    <MESSAGE value="初始项目工程" />
+    <MESSAGE value="2-2" />
+    <MESSAGE value="2-3-20250911-cpy-multi-thread" />
+    <MESSAGE value="2-4-20250912-cpy-discount-calculate" />
+    <MESSAGE value="2-5-20250912-cpy-crowd-tags" />
+    <MESSAGE value="2-6-20250913-cpy-spilt-table" />
+    <MESSAGE value="2-7-20250913-cpy-tagNode" />
+    <MESSAGE value="2-8-250915-cpy-dcc" />
+    <MESSAGE value="2-9-250916-cpy-trade" />
+    <MESSAGE value="2-10-250916-cpy-link-design" />
+    <MESSAGE value="2-11-250916-cpy-trade-rule-link" />
+    <MESSAGE value="2-12-250917-cpy-trade-settlement" />
+    <MESSAGE value="2-12-250918-cpy-settlement-rule" />
+    <MESSAGE value="2-14-250919-cpy-notify-job" />
+    <MESSAGE value="2-20-cpy-redis-cache" />
+    <option name="LAST_COMMIT_MESSAGE" value="2-20-cpy-redis-cache" />
+  </component>
+  <component name="XDebuggerManager">
+    <pin-to-top-manager>
+      <pinned-members>
+        <PinnedItemInfo parentTag="cn.bugstack.domain.trade.model.entity.TradeSettlementRuleFilterBackEntity" memberName="notifyUrl" />
+        <PinnedItemInfo parentTag="cn.bugstack.infrastructure.dao.po.GroupBuyOrder" memberName="validEndTime" />
+        <PinnedItemInfo parentTag="cn.bugstack.domain.activity.service.trial.factory.DefaultActivityStrategyFactory$DynamicContext" memberName="groupBuyActivityDiscountVO" />
+      </pinned-members>
+    </pin-to-top-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

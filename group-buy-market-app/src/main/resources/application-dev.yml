@@ -14,11 +14,13 @@ thread:
         policy: CallerRunsPolicy
 
 # 数据库配置；启动时配置数据库资源信息
+#jdbc:mysql://localhost:3306 password: 1234
+#jdbc:mysql://223.109.140.28:13306 password: 123456
 spring:
   datasource:
     username: root
-    password: 123456
-    url: jdbc:mysql://127.0.0.1:3306/group_buy_market?useUnicode=true&characterEncoding=utf8&autoReconnect=true&zeroDateTimeBehavior=convertToNull&serverTimezone=Asia/Shanghai&useSSL=true
+    password: 1234
+    url: jdbc:mysql://localhost:3306/group_buy_market?useUnicode=true&characterEncoding=utf8&autoReconnect=true&zeroDateTimeBehavior=convertToNull&serverTimezone=Asia/Shanghai&useSSL=true
     driver-class-name: com.mysql.cj.jdbc.Driver
   hikari:
     pool-name: Retail_HikariCP
@@ -40,7 +42,7 @@ mybatis:
 redis:
   sdk:
     config:
-      host: 117.72.38.125
+      host: 223.109.140.28
       port: 16379
       pool-size: 10
       min-idle-size: 5
