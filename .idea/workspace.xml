@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="2-20-cpy-redis-cache">
-      <change beforePath="$PROJECT_DIR$/docs/dev-ops/nginx/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/dev-ops/nginx/html/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_list_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_list_mapper.xml" afterDir="false" />
-    </list>
+    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="3-24-前端代码调整，数据库改为本地" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -276,7 +272,7 @@
       <workItem from="1765454099703" duration="192000" />
       <workItem from="1765454679172" duration="536000" />
       <workItem from="1765608958033" duration="43671000" />
-      <workItem from="1773989242650" duration="31648000" />
+      <workItem from="1773989242650" duration="32345000" />
     </task>
     <task id="LOCAL-00001" summary="初始项目工程">
       <option name="closed" value="true" />
@@ -406,7 +402,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760106437648</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="3-24-前端代码调整，数据库改为本地">
+      <option name="closed" value="true" />
+      <created>1774323809472</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1774323809472</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -457,7 +461,8 @@
     <MESSAGE value="2-12-250918-cpy-settlement-rule" />
     <MESSAGE value="2-14-250919-cpy-notify-job" />
     <MESSAGE value="2-20-cpy-redis-cache" />
-    <option name="LAST_COMMIT_MESSAGE" value="2-20-cpy-redis-cache" />
+    <MESSAGE value="3-24-前端代码调整，数据库改为本地" />
+    <option name="LAST_COMMIT_MESSAGE" value="3-24-前端代码调整，数据库改为本地" />
   </component>
   <component name="XDebuggerManager">
     <pin-to-top-manager>
