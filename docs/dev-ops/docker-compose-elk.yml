@@ -13,10 +13,9 @@ services:
     environment:
       - 'cluster.name=elasticsearch' # 设置集群名称为elasticsearch
       - 'discovery.type=single-node' # 以单一节点模式启动
-      - "cluster.name=docker-cluster" # 设置名称
       - 'ES_JAVA_OPTS=-Xms512m -Xmx512m' # 设置使用jvm内存大小
     networks:
-      - my-network
+      - elk
 
   logstash:
     image: logstash:7.17.28
@@ -37,7 +36,7 @@ services:
     links:
       - elasticsearch:es # 可以用es这个域名访问elasticsearch服务
     networks:
-      - my-network
+      - elk
     depends_on:
       - elasticsearch # 依赖elasticsearch启动后在启动logstash
 
@@ -53,11 +52,11 @@ services:
     links:
       - elasticsearch:es #可以用es这个域名访问elasticsearch服务
     environment:
-      - ELASTICSEARCH_URL=http://elasticsearch:9200 #设置访问elasticsearch的地址
-      - 'elasticsearch.hosts=http://es:9200' #设置访问elasticsearch的地址
+##      - ELASTICSEARCH_URL=http://elasticsearch:9200 #设置访问elasticsearch的地址
+      - elasticsearch.hosts=http://elasticsearch:9200 #设置访问elasticsearch的地址
       - I18N_LOCALE=zh-CN
     networks:
-      - my-network
+      - elk
     depends_on:
       - elasticsearch
 

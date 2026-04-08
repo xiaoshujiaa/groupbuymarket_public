@@ -4,7 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="3-24-前端代码调整，数据库改为本地" />
+    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="3-24-前端代码调整，数据库改为本地">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/java/cn/bugstack/config/TraceIdFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_2025_10_9_20_03__Changes_.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_2025_10_9_20_03__Changes_.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/dev-ops/docker-compose-elk.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docs/dev-ops/docker-compose-elk.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/dev-ops/logstash/logstash.conf" beforeDir="false" afterPath="$PROJECT_DIR$/docs/dev-ops/logstash/logstash.conf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/java/cn/bugstack/config/RedisClientConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/java/cn/bugstack/config/RedisClientConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/java/cn/bugstack/config/RedisClientConfigProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/java/cn/bugstack/config/RedisClientConfigProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-prod.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-prod.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/logback-spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-domain/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-domain/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/group-buy-market-trigger/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-trigger/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -53,63 +71,64 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "Docker.dev-ops/docker-compose-environment-aliyun.yml.redis-admin: Compose Deployment.executor": "Run",
-    "Docker.dev-ops/docker-compose-environment-aliyun.yml.redis: Compose Deployment.executor": "Run",
-    "JUnit.ApiTest.test_rabbitmq.executor": "Run",
-    "JUnit.GroupBuyActivityDaoTest.executor": "Debug",
-    "JUnit.GroupBuyActivityDaoTest.test_queryGroupBuyActivityList.executor": "Debug",
-    "JUnit.GroupBuyActivityDaoTest.test_selectGroupBuyActivityById.executor": "Debug",
-    "JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList.executor": "Run",
-    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial.executor": "Debug",
-    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_error.executor": "Debug",
-    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_no_tag.executor": "Debug",
-    "JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_with_valid_tag.executor": "Debug",
-    "JUnit.ITagServiceTest.test_get_tag_bitmap.executor": "Run",
-    "JUnit.ITagServiceTest.test_queryCrowdTagsJobEntity.executor": "Debug",
-    "JUnit.ITradeLockOrderServiceTest.test_lockMarketPayOrder.executor": "Run",
-    "JUnit.Link01Test.test_model01_01.executor": "Run",
-    "JUnit.Link02Test.test_model02_01.executor": "Run",
-    "JUnit.Link02Test.test_model02_02.executor": "Run",
-    "JUnit.MarketIndexControllerTest.test_queryGroupBuyMarketConfig.executor": "Debug",
-    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder.executor": "Run",
-    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_list.executor": "Debug",
-    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_mq.executor": "Run",
-    "JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_teamId_not_null.executor": "Run",
-    "JUnit.TagCrowdRangeTest.executor": "Debug",
-    "JUnit.TagCrowdRangeTest.testTagCrowdIndex.executor": "Debug",
-    "JUnit.TradeSettlementOrderServiceTest.test_settlementMarketPayOrder.executor": "Run",
-    "Maven.group-buy-market [clean].executor": "Run",
-    "Maven.group-buy-market [validate].executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.Application.executor": "Debug",
-    "git-widget-placeholder": "3-2-260320-cpy-ui-2-interface",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/08_github/group-buy-market/docs",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "MavenSettings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Docker.dev-ops/docker-compose-environment-aliyun.yml.redis-admin: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.dev-ops/docker-compose-environment-aliyun.yml.redis: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ApiTest.test_rabbitmq.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GroupBuyActivityDaoTest.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.GroupBuyActivityDaoTest.test_queryGroupBuyActivityList.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.GroupBuyActivityDaoTest.test_selectGroupBuyActivityById.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.GroupBuyDiscountDaoTest.test_queryGroupBuyDiscountList.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_error.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_no_tag.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.IIndexGroupBuyMarketServiceTest.test_indexMarketTrial_with_valid_tag.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ITagServiceTest.test_get_tag_bitmap.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ITagServiceTest.test_queryCrowdTagsJobEntity.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.ITradeLockOrderServiceTest.test_lockMarketPayOrder.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Link01Test.test_model01_01.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Link02Test.test_model02_01.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Link02Test.test_model02_02.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MarketIndexControllerTest.test_queryGroupBuyMarketConfig.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MarketTradeControllerTest.test_lockMarketPayOrder.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_list.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_mq.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MarketTradeControllerTest.test_lockMarketPayOrder_teamId_not_null.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TagCrowdRangeTest.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.TagCrowdRangeTest.testTagCrowdIndex.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.TradeSettlementOrderServiceTest.test_settlementMarketPayOrder.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.group-buy-market [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.group-buy-market [org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.group-buy-market [validate].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Application.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;3-2-260320-cpy-ui-2-interface&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/08_github/group-buy-market&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -273,6 +292,10 @@
       <workItem from="1765454679172" duration="536000" />
       <workItem from="1765608958033" duration="43671000" />
       <workItem from="1773989242650" duration="32345000" />
+      <workItem from="1774587658380" duration="218000" />
+      <workItem from="1774587883982" duration="12887000" />
+      <workItem from="1775611935356" duration="41000" />
+      <workItem from="1775612019014" duration="9040000" />
     </task>
     <task id="LOCAL-00001" summary="初始项目工程">
       <option name="closed" value="true" />
