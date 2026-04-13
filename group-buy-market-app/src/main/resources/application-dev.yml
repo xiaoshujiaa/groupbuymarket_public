@@ -69,3 +69,8 @@ logging:
   level:
     root: info
   config: classpath:logback-spring.xml
+
+management:
+  health:
+    rabbit:
+      enabled: false  # 关闭RabbitMQ健康检查

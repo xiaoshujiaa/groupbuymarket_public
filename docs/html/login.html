@@ -2,27 +2,175 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>商城登录</title>
-    <link rel="stylesheet" href="css/login.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>商城登录 - 拼团项目</title>
+    <style>
+        /* 现代卡片悬浮风 - 保持与 index.html UI 统一 */
+        :root {
+            --primary-color: #ff416c;
+            --gradient-brand: linear-gradient(135deg, #ff4b2b, #ff416c);
+            --bg-color: #f4f6f9;
+            --text-main: #2b2b2b;
+            --card-radius: 20px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--bg-color);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container { width: 100%; max-width: 400px; padding: 20px; }
+
+        .login-form {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--card-radius);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .login-form h2 {
+            margin-bottom: 30px;
+            color: var(--text-main);
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.3s;
+            background: #f9f9f9;
+            color: var(--text-main);
+        }
+
+        .input-group input:focus {
+            background: white;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(255,65,108,0.1);
+        }
+
+        .input-group label {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+            font-size: 15px;
+            pointer-events: none;
+            transition: 0.3s;
+            background: transparent;
+        }
+
+        /* 悬浮标签特效 (纯 CSS 实现) */
+        .input-group input:focus + label,
+        .input-group input:valid + label {
+            top: 0;
+            font-size: 12px;
+            color: var(--primary-color);
+            background: white;
+            padding: 0 4px;
+        }
+
+        .login-form button {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: var(--gradient-brand);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(255,65,108,0.3);
+            transition: all 0.2s;
+            margin-top: 10px;
+        }
+
+        .login-form button:active { transform: scale(0.96); }
+
+        .error-message {
+            color: var(--primary-color);
+            margin-top: 16px;
+            font-size: 14px;
+            min-height: 20px;
+            display: none;
+        }
+    </style>
 </head>
 <body>
+
 <div class="container">
     <form id="loginForm" class="login-form">
-        <h2>欢迎登录 - 小白拼团</h2>
+        <h2>欢迎登录 - 拼团秒杀</h2>
         <div class="input-group">
-            <input type="text" id="username" required>
+            <input type="text" id="username" required autocomplete="off">
             <label for="username">用户名</label>
         </div>
         <div class="input-group">
             <input type="password" id="password" required>
             <label for="password">密码</label>
         </div>
-        <button type="submit">登录</button>
+        <button type="submit" id="submitBtn">立即登录</button>
         <p class="error-message" id="errorMessage"></p>
     </form>
 </div>
-<script src="js/login.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const loginForm = document.getElementById("loginForm");
+        const errorMessage = document.getElementById("errorMessage");
+        const submitBtn = document.getElementById("submitBtn");
+
+        loginForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value;
+
+            if (!username) {
+                errorMessage.textContent = "用户名不能为空";
+                errorMessage.style.display = "block";
+                return;
+            }
+
+            // 隐藏错误信息
+            errorMessage.style.display = "none";
+
+            // 设置按钮的 UI 动效，让体验更逼真
+            const originalBtnText = submitBtn.textContent;
+            submitBtn.textContent = "登录中...";
+            submitBtn.style.opacity = "0.8";
+            submitBtn.disabled = true;
+
+            // 设置Cookie (有效期为1天)
+            const expirationDate = new Date();
+            expirationDate.setDate(expirationDate.getDate() + 1);
+            document.cookie = `username=${username}; expires=${expirationDate.toUTCString()}; path=/`;
+
+            // 模拟网络延迟 (300毫秒)，然后跳转到首页
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 300);
+        });
+    });
+</script>
+
 </body>
 </html>
-

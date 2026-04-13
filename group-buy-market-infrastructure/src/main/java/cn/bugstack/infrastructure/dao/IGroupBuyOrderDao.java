@@ -1,5 +1,6 @@
 package cn.bugstack.infrastructure.dao;
 
+import cn.bugstack.domain.activity.model.valobj.DangerTeamVO;
 import cn.bugstack.infrastructure.dao.po.GroupBuyOrder;
 import org.apache.ibatis.annotations.Mapper;
 
@@ -37,4 +38,5 @@ public interface IGroupBuyOrderDao {
 
     Integer queryAllUserCount(Set<String> teamIds);
 
+    List<DangerTeamVO> queryDangerTeamList();
 }

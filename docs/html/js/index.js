@@ -1,14 +1,17 @@
+// 1. 获取 Cookie 函数
 function getCookie(name) {
-  let cookieArr = document.cookie.split(";");
-  for(let i = 0; i < cookieArr.length; i++) {
-      let cookiePair = cookieArr[i].split("=");
-      if(name == cookiePair[0].trim()) {
-          return decodeURIComponent(cookiePair[1]);
-      }
-  }
-  return null;
+    let cookieArr = document.cookie.split(";");
+    for(let i = 0; i < cookieArr.length; i++) {
+        let cookiePair = cookieArr[i].split("=");
+        if(name == cookiePair[0].trim()) {
+            return decodeURIComponent(cookiePair[1]);
+        }
+    }
+    // 本地测试小贴士：如果你在没有启动后端的环境下测试导致无法登录，可以临时把这里改成 return "test_user";
+    return null;
 }
 
+// 2. 随机生成交易号
 function generateRandomNumber(length) {
     let result = '';
     for (let i = 0; i < length; i++) {
@@ -17,28 +20,7 @@ function generateRandomNumber(length) {
     return result;
 }
 
-// 轮播图逻辑
-const swiperWrapper = document.querySelector('.swiper-wrapper');
-const pagination = document.querySelector('.swiper-pagination');
-let currentIndex = 0;
-
-// 创建分页点
-for(let i=0; i<3; i++) {
-    const dot = document.createElement('div');
-    dot.className = `swiper-dot${i===0 ? ' active' : ''}`;
-    pagination.appendChild(dot);
-}
-
-// 自动轮播
-setInterval(() => {
-    currentIndex = (currentIndex + 1) % 3;
-    swiperWrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
-    document.querySelectorAll('.swiper-dot').forEach((dot, index) => {
-        dot.className = `swiper-dot${index === currentIndex ? ' active' : ''}`;
-    });
-}, 3000);
-
-// 倒计时逻辑（完整实现）
+// 3. 倒计时逻辑（完整实现）
 class Countdown {
     constructor(element, initialTime) {
         this.element = element;
@@ -48,8 +30,12 @@ class Countdown {
     }
 
     parseTime(timeString) {
-        const [hours, minutes, seconds] = timeString.split(':').map(Number);
-        return hours * 3600 + minutes * 60 + seconds;
+        if (!timeString || !timeString.includes(':')) return 0;
+        const parts = timeString.split(':').map(Number);
+        if (parts.length === 3) {
+            return parts[0] * 3600 + parts[1] * 60 + parts[2];
+        }
+        return 0;
     }
 
     formatTime(seconds) {
@@ -77,3 +63,29 @@ class Countdown {
         clearInterval(this.timer);
     }
 }
+
+// 4. 轮播图逻辑 (包裹在 DOMContentLoaded 中确保元素已加载)
+document.addEventListener('DOMContentLoaded', function() {
+    const swiperWrapper = document.querySelector('.swiper-wrapper');
+    const pagination = document.querySelector('.swiper-pagination');
+
+    if (!swiperWrapper || !pagination) return;
+
+    let currentIndex = 0;
+
+    // 创建分页点
+    for(let i=0; i<3; i++) {
+        const dot = document.createElement('div');
+        dot.className = `swiper-dot${i===0 ? ' active' : ''}`;
+        pagination.appendChild(dot);
+    }
+
+    // 自动轮播
+    setInterval(() => {
+        currentIndex = (currentIndex + 1) % 3;
+        swiperWrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+        document.querySelectorAll('.swiper-dot').forEach((dot, index) => {
+            dot.className = `swiper-dot${index === currentIndex ? ' active' : ''}`;
+        });
+    }, 3000);
+});

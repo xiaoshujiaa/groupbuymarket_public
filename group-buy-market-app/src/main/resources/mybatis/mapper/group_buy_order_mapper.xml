@@ -106,5 +106,22 @@
             #{teamId}
         </foreach>
     </select>
+    <select id="queryDangerTeamList" resultType="cn.bugstack.domain.activity.model.valobj.DangerTeamVO">
+        SELECT
+            t.team_id AS teamId,
+            t.activity_id AS activityId,
+            s.goods_id AS goodsId
+        FROM group_buy_order t
+                 -- 关联营销配置表，获取真实的商品ID
+                 INNER JOIN sc_sku_activity s ON (
+            t.activity_id = s.activity_id
+                AND t.source = s.source
+                AND t.channel = s.channel
+            )
+        WHERE t.status = 0
+          AND (t.target_count - t.complete_count) = 1
+          AND t.valid_end_time &lt; DATE_ADD(NOW(), INTERVAL 10 MINUTE)
+          AND t.valid_end_time &gt; NOW()
+    </select>
 
 </mapper>

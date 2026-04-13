@@ -1,248 +1,316 @@
+/* css/index.css - 极简高端商业风 (Mobile + PC 极致适配，丰富页面版式) */
+
+:root {
+    /* 品牌色系 */
+    --primary-color: #ff416c;
+    --primary-hover: #e6355d;
+    --primary-light: #fff0f3;
+    --gradient-brand: linear-gradient(135deg, #ff4e76 0%, #ff2a58 100%);
+
+    /* 中性色系 */
+    --bg-body: #f2f3f6; /* 稍微加深一点点背景，让白卡片更凸显 */
+    --bg-surface: #ffffff;
+    --text-title: #111111;
+    --text-main: #333333;
+    --text-sub: #888888;
+    --border-color: #eeeeee;
+
+    /* 圆角与阴影 */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 24px;
+
+    /* 质感阴影 */
+    --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.03);
+    --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* 基础重置 */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
 }
+
+html {
+    background-color: var(--bg-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
 body {
-    background: #f5f5f5;
-    font-family: Arial, sans-serif;
-}
-
-/* 轮播图样式 */
-.swiper-container {
-    width: 100%;
-    height: 375px;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    color: var(--text-main);
+    padding-bottom: 90px;
     position: relative;
-    overflow: hidden;
-}
-.swiper-wrapper {
-    display: flex;
-    transition: transform 0.3s;
-}
-.swiper-slide {
-    flex: 0 0 100%;
-    height: 375px;
-}
-.swiper-slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-.swiper-pagination {
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    gap: 6px;
-}
-.swiper-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: rgba(255,255,255,0.5);
-    transition: all 0.3s;
-}
-.swiper-dot.active {
-    background: #ff5000;
-    width: 16px;
-    border-radius: 4px;
+    margin: 0 auto;
 }
 
-/* 商品信息 */
+/* ==========================================
+   1. 移动端默认样式
+   ========================================== */
+
+/* 轮播图 */
+.swiper-container { width: 100%; height: 100vw; max-height: 400px; position: relative; overflow: hidden; background: #fff;}
+.swiper-wrapper { display: flex; transition: transform 0.4s ease-out; height: 100%;}
+.swiper-slide { flex: 0 0 100%; height: 100%; display: flex; justify-content: center; align-items: center; background: #fafafa;}
+.swiper-slide img { width: 100%; height: 100%; object-fit: cover; }
+.swiper-pagination { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 5; }
+.swiper-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(0,0,0,0.15); transition: all 0.3s; }
+.swiper-dot.active { background: var(--bg-surface); width: 16px; border-radius: 3px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+
+/* 商品信息区 */
 .product-info {
-    padding: 15px;
-    background: white;
+    padding: 20px;
+    background: var(--bg-surface);
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    margin-top: -16px;
+    position: relative;
+    z-index: 10;
 }
-.product-title {
-    font-size: 18px;
-    color: #333;
-    line-height: 1.4;
-    margin-bottom: 8px;
-}
+.product-title { font-size: 22px; font-weight: 600; line-height: 1.4; margin-bottom: 12px; color: var(--text-title); letter-spacing: 0.5px;}
 .promotion-tag {
-    display: inline-block;
-    padding: 2px 6px;
-    background: linear-gradient(90deg,#ff5000,#ff8000);
-    color: white;
-    border-radius: 2px;
-    font-size: 12px;
-    margin-right: 8px;
+    display: inline-flex; align-items: center; padding: 3px 8px;
+    background: var(--primary-light); color: var(--primary-color);
+    border-radius: 4px; font-size: 11px; font-weight: 600; margin-right: 8px;
 }
-.promotion-text {
-    font-size: 14px;
-    color: #ff5000;
-    margin: 8px 0;
+.promotion-text { font-size: 14px; color: var(--primary-color); font-weight: 500; }
+
+/* 纯 CSS 注入服务保障标签 */
+.product-info::after {
+    content: "👑 品牌授权 \00A0\00A0\00A0 🛡️ 假一赔十 \00A0\00A0\00A0 ⚡ 极速退款";
+    display: block;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--border-color);
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
 }
 
 /* 拼单列表 */
-.group-list {
-    margin: 15px;
-    background: white;
-    border-radius: 8px;
-    padding: 10px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-}
+.group-list { margin: 16px; display: flex; flex-direction: column; gap: 10px; }
 .group-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 0;
-    border-bottom: 1px solid #eee;
-}
-.group-item:last-child {
-    border-bottom: none;
-}
-.group-status {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 12px;
-    color: #999;
-    margin-top: 4px;
-}
-.countdown {
-    color: #ff5000;
-    font-weight: bold;
-}
-.right {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 4px;
-}
-.user-info {
-    font-size: 14px;
-    color: #333;
-}
-.group-status {
-    font-size: 12px;
-    color: #999;
-    margin-top: 4px;
-}
-.group-btn {
-    background: #ff5000;
-    color: white;
-    border: none;
-    padding: 8px 20px;
-    border-radius: 15px;
-    font-size: 14px;
-    cursor: pointer;
-}
-.countdown {
-    font-size: 14px;
-    color: #ff5000;
+    background: var(--bg-surface);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    display: flex; justify-content: space-between; align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.02);
 }
 
-/* 价格区域 */
-.area {
-    padding: 30px;
-    border-top: 1px solid #eee;
+.user-profile { display: flex; align-items: center; gap: 12px; }
+.avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: #eef0f4; color: var(--text-sub);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; font-weight: 600;
 }
-.original-price {
-    font-size: 14px;
-    color: #999;
-    text-decoration: line-through;
-    margin-right: 10px;
+.user-details { display: flex; flex-direction: column; gap: 3px; }
+.user-name { font-size: 14px; font-weight: 500; color: var(--text-title); }
+.group-status { font-size: 12px; color: var(--text-sub); }
+.highlight { color: var(--primary-color); font-weight: 600; margin: 0 2px; }
+.countdown { color: var(--text-title); font-weight: 600; font-family: -apple-system, monospace; font-size: 12px;}
+
+.group-btn {
+    background: var(--primary-light); color: var(--primary-color);
+    border: none; padding: 8px 16px; border-radius: var(--radius-sm);
+    font-size: 13px; font-weight: 600; cursor: pointer;
+    transition: all 0.2s ease;
 }
-.discount-price {
-    font-size: 24px;
-    color: #ff5000;
-    font-weight: bold;
-}
+.group-btn:active { transform: translateY(1px); background: #ffe0e6; }
 
 /* 底部操作栏 */
 .action-bar {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: white;
-    padding: 10px 15px;
-    display: flex;
-    gap: 10px;
-    box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+    position: fixed; bottom: 0; left: 0; width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    padding: 10px 16px; padding-bottom: calc(10px + env(safe-area-inset-bottom));
+    display: flex; gap: 12px;
+    border-top: 1px solid var(--border-color);
+    z-index: 100;
 }
 .action-btn {
-    flex: 1;
-    padding: 12px;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    cursor: pointer;
+    flex: 1; padding: 14px; border: none; border-radius: var(--radius-sm);
+    font-size: 15px; font-weight: 600; cursor: pointer;
+    transition: background 0.2s;
 }
-.buy-alone {
-    background: #ffece5;
-    color: #ff5000;
-}
-.group-buy {
-    background: linear-gradient(90deg,#ff5000,#ff8000);
-    color: white;
-}
+.action-btn:active { filter: brightness(0.95); }
+.buy-alone { background: #f2f3f5; color: var(--text-main); }
+.group-buy { background: var(--gradient-brand); color: white; }
 
-/* 支付弹窗样式 */
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 1;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.4);
-}
-
+/* 支付弹窗 */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); backdrop-filter: blur(2px); }
 .modal-content {
-  background-color: #fefefe;
-  margin: 15% auto;
-  padding: 20px;
-  border: 1px solid #888;
-  width: 80%;
-  max-width: 400px;
-  text-align: center;
-  border-radius: 5px;
+    background-color: var(--bg-surface); margin: 25vh auto; padding: 32px 24px;
+    width: 85%; max-width: 320px; text-align: center;
+    border-radius: var(--radius-lg); border: none;
+    box-shadow: 0 24px 48px rgba(0,0,0,0.1);
 }
-
-.qr-code {
-  width: 200px;
-  height: 200px;
-  margin: 20px 0;
-}
-
-.button-group {
-  display: flex;
-  justify-content: space-around;
-  margin-top: 20px;
-}
-
+.qr-code { width: 160px; height: 160px; margin: 20px 0; border-radius: var(--radius-sm); border: 1px solid var(--border-color); object-fit: cover;}
+.button-group { display: flex; justify-content: space-around; margin-top: 24px; gap: 12px;}
 .button-group button {
-  padding: 10px 20px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+    flex: 1; border-radius: var(--radius-sm); font-weight: 600; padding: 12px 0;
+    transition: all 0.2s;
 }
+.button-group button:active { filter: brightness(0.95); }
+#cancelPayment { background-color: #f2f3f5; color: var(--text-main); border: none; cursor: pointer;}
+#completePayment { background-color: var(--primary-color); color: white; border: none; cursor: pointer;}
 
-#cancelPayment {
-  background-color: #f0f0f0;
-  color: #333;
-}
+.group-item.empty-tips { justify-content: center; background: transparent; box-shadow: none; border: 1px dashed #d9d9d9;}
+.tips-content { color: var(--text-sub); font-size: 13px; }
 
-#completePayment {
-  background-color: #4caf50;
-  color: white;
-}
+/* ==========================================
+   2. PC 网页端样式 (加入虚拟头部、微高光、调整边距)
+   ========================================== */
+@media screen and (min-width: 768px) {
+    html {
+        background-color: var(--bg-body);
+        /* 背景增加极微弱的品牌色光晕，打破纯白和纯灰的死板 */
+        background-image:
+                radial-gradient(circle at 15% 0%, rgba(255, 65, 108, 0.04) 0%, transparent 40%),
+                radial-gradient(circle at 85% 100%, rgba(255, 65, 108, 0.03) 0%, transparent 40%);
+        background-attachment: fixed;
+        min-height: 100vh;
+    }
 
-/* 空状态提示 */
-.group-item.empty-tips {
-    text-align: center;
-    padding: 20px;
-    background: #f8f8f8;
-    border-radius: 8px;
-    margin: 10px;
-}
+    body {
+        display: grid;
+        grid-template-columns: 460px 1fr;
+        gap: 0 48px;
 
-.tips-content {
-    color: #666;
-    font-size: 14px;
-    letter-spacing: 1px;
+        max-width: 1080px;
+        width: 90%;
+        /* 核心修改：整体向下移动 120px，给顶部虚拟 Header 留出充足空间 */
+        margin: 120px auto 80px;
+        padding: 40px;
+        background: var(--bg-surface);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-card);
+        border: 1px solid rgba(255,255,255,0.8);
+    }
+
+    /* 🎩 纯 CSS 注入的“虚拟头部” (Virtual Header) */
+    body::before {
+        content: "🛍️ 欢迎进入小chen拼团项目";
+        position: absolute;
+        top: -65px;
+        left: 0;
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--text-title);
+        letter-spacing: 1px;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.03); /* 文字轻微浮雕感 */
+    }
+
+    /* 🎩 纯 CSS 注入的右上角“信任徽章” */
+    body::after {
+        content: "✅ 官方正品 \00A0\00A0 🚚 全场包邮 \00A0\00A0 🛡️ 售后无忧";
+        position: absolute;
+        top: -50px;
+        right: 0;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-sub);
+    }
+
+    /* 左侧：商品大图 */
+    .swiper-container {
+        grid-column: 1 / 2;
+        grid-row: 1 / 4;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        max-height: 460px;
+        border-radius: var(--radius-md);
+        box-shadow: none;
+        border: 1px solid var(--border-color);
+        position: sticky;
+        top: 40px;
+    }
+
+    /* 右侧上部：商品标题和价格信息 */
+    .product-info {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        margin-top: 0;
+        padding: 0 0 24px 0;
+        box-shadow: none;
+        border-bottom: 1px solid var(--border-color);
+        border-radius: 0;
+    }
+    .product-title {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        color: var(--text-title);
+    }
+    .promotion-text {
+        font-size: 16px;
+    }
+    .product-info::after {
+        font-size: 14px; /* PC 端保障文字稍大一点 */
+        padding-top: 20px;
+    }
+
+    /* 右侧中部：拼单列表 */
+    .group-list {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+        margin: 24px 0;
+        padding-right: 0;
+        gap: 12px;
+    }
+    .group-item {
+        background: #fafbfc;
+        box-shadow: none;
+        padding: 16px 20px;
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        transition: all 0.2s ease;
+    }
+    .group-item:hover {
+        background: var(--bg-surface);
+        box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        border-color: rgba(0,0,0,0.08);
+    }
+
+    .avatar { background: #f0f2f5; color: var(--text-main); font-weight: 500; }
+    .group-btn:hover { background: var(--primary-color); color: white; }
+
+    /* 右侧下部：购买操作按钮栏 */
+    .action-bar {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+        position: static;
+        background: transparent;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: none;
+        padding: 0;
+        border-top: none;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-top: 16px;
+    }
+    .action-btn {
+        flex: 0 1 200px;
+        padding: 16px;
+        font-size: 16px;
+        border-radius: var(--radius-sm);
+        transition: all 0.2s ease;
+    }
+    .action-btn:hover { transform: translateY(-2px); }
+    .group-buy:hover { box-shadow: 0 6px 16px rgba(255, 65, 108, 0.2); }
+    .buy-alone { background: var(--bg-surface); border: 1px solid #d9d9d9; }
+    .buy-alone:hover { border-color: #bfbfbf; color: var(--text-title); }
+
+    .area { display: none; }
+
+    .modal-content {
+        margin: 20vh auto;
+        padding: 40px;
+        max-width: 400px;
+        box-shadow: var(--shadow-hover);
+    }
 }

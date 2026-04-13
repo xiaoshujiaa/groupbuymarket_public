@@ -1,5 +1,6 @@
 package cn.bugstack.infrastructure.dao;
 
+import cn.bugstack.domain.activity.model.valobj.DangerTeamVO;
 import cn.bugstack.infrastructure.dao.po.GroupBuyActivity;
 import org.apache.ibatis.annotations.Mapper;
 
@@ -20,5 +21,6 @@ public interface IGroupBuyActivityDao {
     GroupBuyActivity queryValidGroupBuyActivityId(Long activityId);
 
     GroupBuyActivity queryGroupBuyActivityByActivityId(Long activityId);
+
 
 }

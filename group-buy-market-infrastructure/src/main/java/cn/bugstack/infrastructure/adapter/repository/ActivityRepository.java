@@ -252,4 +252,15 @@ public class ActivityRepository implements IActivityRepository {
                 .build();
     }
 
+    @Override
+    public List<DangerTeamVO> queryDangerTeamList() {
+        List<DangerTeamVO> dangerTeamVOS=groupBuyOrderDao.queryDangerTeamList();
+
+        if(null==dangerTeamVOS){
+            return Collections.emptyList();
+
+        }
+        return  dangerTeamVOS;
+    }
+
 }
