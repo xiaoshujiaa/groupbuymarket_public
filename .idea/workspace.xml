@@ -4,37 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="3-24-前端代码调整，数据库改为本地">
-      <change afterPath="$PROJECT_DIR$/docs/html/images/sku-convex1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/html/images/sku-convex2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/html/images/sku-convex3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/group-buy-market-domain/src/main/java/cn/bugstack/domain/activity/model/valobj/DangerTeamVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/group-buy-market-trigger/src/main/java/cn/bugstack/trigger/job/RobotGroupBuyJob.java" afterDir="false" />
+    <list default="true" id="75d83cf9-4293-4e46-b86f-3d47d7140a77" name="Changes" comment="3-4，添加功能：机器人拼团">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/html/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/css/index.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/html/css/login.css" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/css/login.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/html/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/js/index.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/html/js/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/js/login.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/html/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/html/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/UI.drawio" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/css/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/css/login.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/images/sku-13811216-01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/images/sku-13811216-02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/images/sku-13811216-03.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/images/sku-13811216-04.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/js/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/js/login.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ui/html/login.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/application-dev.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_activity_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_activity_mapper.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-app/src/main/resources/mybatis/mapper/group_buy_order_mapper.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-domain/src/main/java/cn/bugstack/domain/activity/adapter/repository/IActivityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-domain/src/main/java/cn/bugstack/domain/activity/adapter/repository/IActivityRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/adapter/repository/ActivityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/adapter/repository/ActivityRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyActivityDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyActivityDao.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyOrderDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/group-buy-market-infrastructure/src/main/java/cn/bugstack/infrastructure/dao/IGroupBuyOrderDao.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,7 +28,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="3-4-260413-cpy-cache" />
+        <entry key="$PROJECT_DIR$" value="refine" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -122,9 +96,9 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.Application.executor": "Run",
-    "git-widget-placeholder": "3-4-260413-cpy-cache",
+    "git-widget-placeholder": "3-5-260414-cpy-refine1",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/07_java/GroupBuyDiscount",
+    "last_opened_file_path": "D:/08_github/ai/ai-agent-station-study",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -309,6 +283,8 @@
       <workItem from="1774587883982" duration="12887000" />
       <workItem from="1775611935356" duration="41000" />
       <workItem from="1775612019014" duration="9040000" />
+      <workItem from="1776165475750" duration="1554000" />
+      <workItem from="1776167720516" duration="18283000" />
     </task>
     <task id="LOCAL-00001" summary="初始项目工程">
       <option name="closed" value="true" />
@@ -446,7 +422,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774323809472</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="3-4，添加功能：机器人拼团">
+      <option name="closed" value="true" />
+      <created>1776081101803</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1776081101803</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -468,7 +452,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="3-3-260408-cpy-ui-2-interface" />
+                        <option value="3-5-260414-cpy-refine1" />
                       </list>
                     </value>
                   </entry>
@@ -498,7 +482,8 @@
     <MESSAGE value="2-14-250919-cpy-notify-job" />
     <MESSAGE value="2-20-cpy-redis-cache" />
     <MESSAGE value="3-24-前端代码调整，数据库改为本地" />
-    <option name="LAST_COMMIT_MESSAGE" value="3-24-前端代码调整，数据库改为本地" />
+    <MESSAGE value="3-4，添加功能：机器人拼团" />
+    <option name="LAST_COMMIT_MESSAGE" value="3-4，添加功能：机器人拼团" />
   </component>
   <component name="XDebuggerManager">
     <pin-to-top-manager>

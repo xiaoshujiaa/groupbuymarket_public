@@ -1,106 +1,323 @@
+/* ========================================
+   现代 Glassmorphism 登录页面样式
+   - 彻底解决 Chrome 自动填充蓝底问题
+   - 浮动标签设计，避免文字重叠
+   - 响应式 + 高级动效
+======================================== */
+
 :root {
+  /* 品牌色 */
   --primary-color: #ff416c;
-  --gradient-brand: linear-gradient(135deg, #ff4b2b, #ff416c);
-  --bg-color: #f4f6f9;
-  --text-main: #2b2b2b;
-  --card-radius: 20px;
+  --primary-dark: #ff2f5e;
+  --gradient-brand: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-glow: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+
+  /* 背景与卡片 */
+  --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  --card-radius: 24px;
+
+  /* 文字颜色 */
+  --text-primary: #2d3748;
+  --text-secondary: #718096;
+  --text-muted: #a0aec0;
+
+  /* 输入框 */
+  --input-bg: #f7fafc;
+  --input-border: #e2e8f0;
+  --input-focus-border: #667eea;
+  --input-focus-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
-  background: var(--bg-color);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg-gradient);
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
 }
 
-.container { width: 100%; max-width: 400px; padding: 20px; }
+/* 背景装饰动画 */
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: float 20s infinite ease-in-out;
+}
 
-.login-form {
-  background: white;
-  padding: 40px 30px;
+body::before {
+  width: 400px;
+  height: 400px;
+  top: -200px;
+  left: -200px;
+  animation-delay: 0s;
+}
+
+body::after {
+  width: 300px;
+  height: 300px;
+  bottom: -150px;
+  right: -150px;
+  animation-delay: 10s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(50px, 50px) scale(1.1); }
+}
+
+/* ========================================
+   登录卡片容器
+======================================== */
+.login-container {
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  z-index: 10;
+}
+
+.login-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
   border-radius: var(--card-radius);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-  text-align: center;
+  box-shadow: var(--card-shadow);
+  padding: 48px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  animation: slideUp 0.6s ease-out;
 }
 
-.login-form h2 {
-  margin-bottom: 30px;
-  color: var(--text-main);
-  font-size: 22px;
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   卡片头部
+======================================== */
+.card-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.brand-title {
+  font-size: 32px;
   font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+/* ========================================
+   表单样式
+======================================== */
+.login-form {
+  margin-bottom: 24px;
 }
 
 .input-group {
   position: relative;
-  margin-bottom: 24px;
-  text-align: left;
+  margin-bottom: 28px;
 }
 
-.input-group input {
+/* 浮动标签 - 始终在输入框上方，避免重叠 */
+.floating-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+/* 输入框样式 */
+.form-input {
   width: 100%;
-  padding: 16px;
-  border: 1px solid #eee;
+  padding: 14px 16px;
+  font-size: 15px;
+  color: var(--text-primary);
+  background: var(--input-bg);
+  border: 2px solid var(--input-border);
   border-radius: 12px;
-  font-size: 15px;
   outline: none;
-  transition: all 0.3s;
-  background: #f9f9f9;
-  color: var(--text-main);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: inherit;
 }
 
-.input-group input:focus {
-  background: white;
-  border-color: var(--primary-color);
-  box-shadow: 0 0 0 4px rgba(255,65,108,0.1);
+.form-input:focus {
+  background: #ffffff;
+  border-color: var(--input-focus-border);
+  box-shadow: var(--input-focus-shadow);
 }
 
-.input-group label {
-  position: absolute;
-  left: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #999;
-  font-size: 15px;
-  pointer-events: none;
-  transition: 0.3s;
-  background: transparent;
+.input-group:focus-within .floating-label {
+  color: var(--input-focus-border);
 }
 
-/* 悬浮标签特效 (纯 CSS 实现) */
-.input-group input:focus + label,
-.input-group input:valid + label {
-  top: 0;
-  font-size: 12px;
-  color: var(--primary-color);
-  background: white;
-  padding: 0 4px;
+/* ========================================
+   彻底干掉 Chrome 自动填充的蓝底
+======================================== */
+.form-input:-webkit-autofill,
+.form-input:-webkit-autofill:hover,
+.form-input:-webkit-autofill:focus,
+.form-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--input-bg) inset !important;
+  -webkit-text-fill-color: var(--text-primary) !important;
+  transition: background-color 5000s ease-in-out 0s;
+  caret-color: var(--text-primary);
 }
 
-.login-form button {
+.form-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+}
+
+/* ========================================
+   提交按钮 - 渐变 + 发光动效
+======================================== */
+.submit-btn {
   width: 100%;
   padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--gradient-brand);
   border: none;
   border-radius: 12px;
-  background: var(--gradient-brand);
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(255,65,108,0.3);
-  transition: all 0.2s;
-  margin-top: 10px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  margin-top: 8px;
 }
 
-.login-form button:active { transform: scale(0.96); }
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
 
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* 按钮发光扫光层 */
+.btn-glow {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.submit-btn:hover .btn-glow {
+  left: 100%;
+}
+
+.btn-text {
+  position: relative;
+  z-index: 1;
+}
+
+/* ========================================
+   错误提示
+======================================== */
 .error-message {
-  color: var(--primary-color);
-  margin-top: 16px;
+  color: #e53e3e;
   font-size: 14px;
-  min-height: 20px;
+  margin-top: 16px;
+  padding: 12px;
+  background: rgba(254, 215, 215, 0.5);
+  border-radius: 8px;
+  border-left: 4px solid #e53e3e;
   display: none;
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+/* ========================================
+   卡片底部
+======================================== */
+.card-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.link-primary {
+  color: var(--input-focus-border);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.link-primary:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* ========================================
+   响应式设计
+======================================== */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 36px 24px;
+  }
+
+  .brand-title {
+    font-size: 28px;
+  }
+
+  .brand-subtitle {
+    font-size: 14px;
+  }
+
+  body::before,
+  body::after {
+    display: none;
+  }
 }

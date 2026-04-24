@@ -38,3 +38,5 @@ build/
 .DS_Store
 /group-buy-market-app/data/
 /data/
+
+/group-buy-market-app/src/main/resources/application-dev.yml
